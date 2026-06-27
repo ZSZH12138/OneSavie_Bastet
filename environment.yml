@@ -1,0 +1,5 @@
+name: onesavie-bastet-stage1
+channels:
+  - defaults
+dependencies:
+  - python=3.11

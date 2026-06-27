@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Competition data and generated artifacts
+train/
+test/
+docs/
+resources/
+outputs/
+report/
+deliverables/
+res/
+cache/
+node_cache/
+*.csv
+*.pdf
+*.pptx
+*.aux
+*.log
+*.out
+*.toc
